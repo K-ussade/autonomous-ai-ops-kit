@@ -13,7 +13,7 @@ This repository does not contain live agents, executable agent orchestration, pr
 | Field | Value |
 | --- | --- |
 | Status | Scaffolded / published |
-| Steward | Alexandra Caussade public technical identity |
+| Steward | K-ussade public technical brand/account surface, stewarded by Alexandra Caussade |
 | Repository type | Public operations documentation kit |
 | Runtime status | Documentation-only; not an autonomous agent runtime |
 | Canonical source | GitHub public repository after publication |

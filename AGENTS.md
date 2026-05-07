@@ -10,7 +10,7 @@ It is not an autonomous agent runtime, trading bot, production operations system
 
 ## Authority
 
-- Alexandra Caussade stewards this public technical proof surface.
+- Alexandra Caussade stewards this repository through the K-ussade public technical brand/account surface.
 - Human review remains upstream of external action, publication, escalation, and sensitive-claim decisions.
 - Codex may draft public-safe documentation, templates, synthetic examples, diagrams, and validation checks.
 - Codex is not operations authority, legal authority, security authority, financial authority, or publication authority.
